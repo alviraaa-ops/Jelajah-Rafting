@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rafting Syifa Adventure - Taklukkan Arus, Ciptakan Cerita!</title>
+
+  <!-- PENTING: Tailwind CDN dimuat DULUAN, baru style.css.
+       Supaya CSS custom kita yang menang kalau ada bentrok class. -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="fixed top-0 left-0 right-0 z-50 flex justify-center pointer-events-none px-4">
+  <nav id="mainNavbar" class="mt-3 w-full max-w-6xl rounded-2xl sm:rounded-full pointer-events-auto transition-all duration-500 px-6 py-3">
+    <div class="flex items-center justify-between">
+
+      <a href="#home" class="flex items-center gap-3 text-white shrink-0">
+        <img src="images/logo.png" alt="Logo Rafting Syifa" class="w-11 h-11 object-contain" onerror="this.src='images/placeholder.jpg'" />
+        <div class="flex flex-col leading-none">
+          <span class="font-display text-[15px] font-bold tracking-[0.02em] uppercase leading-none">Rafting <span class="text-amber-400">Syifa</span></span>
+          <span class="text-[9px] font-semibold tracking-[0.35em] text-white/50 uppercase mt-1">Adventure</span>
+        </div>
+      </a>
+
+      <div class="hidden md:flex items-center gap-9 text-[13px] font-semibold tracking-wide">
+        <a href="#home" class="nav-link text-white/80 hover:text-white transition-colors duration-200">Home</a>
+        <a href="#profil" class="nav-link text-white/80 hover:text-white transition-colors duration-200">Tentang Kami</a>
+        <a href="#packages" class="nav-link text-white/80 hover:text-white transition-colors duration-200">Paket</a>
+        <a href="#gallery" class="nav-link text-white/80 hover:text-white transition-colors duration-200">Galeri</a>
+        <a href="#testimoni" class="nav-link text-white/80 hover:text-white transition-colors duration-200">Testimoni</a>
+      </div>
+
+      <div class="hidden md:block shrink-0">
+        <a href="#booking" class="inline-flex items-center gap-2 bg-gradient-to-r from-[#FF6A3D] to-[#E14F22] hover:from-[#E14F22] hover:to-[#C43D16] text-white font-bold px-5 py-2.5 rounded-full text-xs shadow-md hover:shadow-[#FF6A3D]/30 hover:-translate-y-0.5 transition-all duration-200">
+          <i class="fas fa-paper-plane text-[10px]"></i> Pesan Sekarang
+        </a>
+      </div>
+
+      <div class="md:hidden">
+        <button id="menuToggle" class="text-white p-2 focus:outline-none hover:opacity-80 transition">
+          <i id="menuIcon" class="fas fa-bars text-xl"></i>
+        </button>
+      </div>
+
+    </div>
+  </nav>
+</div>
+
+<div id="mobileMenuOverlay" class="md:hidden" onclick="closeMobileMenu()"></div>
+
+<div id="mobileMenu" class="md:hidden fixed top-[76px] left-4 right-4 z-40 rounded-3xl overflow-hidden max-h-0 transition-all duration-300">
+  <div class="p-4 space-y-1 mobile-menu-panel">
+    <a href="#home" class="menu-item block px-4 py-3 rounded-2xl text-white/90 font-semibold hover:bg-white/10 hover:text-amber-400 transition">Home</a>
+    <a href="#profil" class="menu-item block px-4 py-3 rounded-2xl text-white/90 font-semibold hover:bg-white/10 hover:text-amber-400 transition">Tentang Kami</a>
+    <a href="#packages" class="menu-item block px-4 py-3 rounded-2xl text-white/90 font-semibold hover:bg-white/10 hover:text-amber-400 transition">Paket</a>
+    <a href="#gallery" class="menu-item block px-4 py-3 rounded-2xl text-white/90 font-semibold hover:bg-white/10 hover:text-amber-400 transition">Galeri</a>
+    <a href="#testimoni" class="menu-item block px-4 py-3 rounded-2xl text-white/90 font-semibold hover:bg-white/10 hover:text-amber-400 transition">Testimoni</a>
+  </div>
+</div>
+
+<!-- HERO -->
+<section id="home" class="relative min-h-screen flex items-center justify-center pt-24 pb-16 bg-cover bg-no-repeat bg-[center_30%] sm:bg-[70%_center]" style="background-image: linear-gradient(to bottom, rgba(7, 43, 48, 0.88), rgba(14, 92, 104, 0.75)), url('images/hero-bg.jpg');">
+
+  <div class="max-w-4xl mx-auto px-5 text-center flex flex-col items-center justify-center space-y-8">
+
+    <div class="inline-flex items-center gap-2 bg-[#FF6A3D]/15 border border-[#FF6A3D]/30 text-[#FFB27A] px-4 py-1.5 rounded-full text-xs font-bold tracking-wide uppercase animate-fade-in">
+      <i class="fas fa-star text-[10px]"></i> Rafting Ekstrem #1 di Bogor
+    </div>
+
+    <div class="flex flex-col items-center text-center max-w-4xl mx-auto px-6">
+      <h1 class="font-display text-4xl sm:text-6xl font-extrabold tracking-tight text-white uppercase leading-[1.05] mb-3">
+        Rafting Syifa <span class="bg-gradient-to-r from-[#FFC145] to-[#FF6A3D] bg-clip-text text-transparent">Adventure</span>
+      </h1>
+
+      <p class="text-lg sm:text-2xl italic font-semibold tracking-wide text-transparent bg-clip-text bg-gradient-to-r from-slate-200 via-orange-300 to-slate-200 max-w-2xl mb-10 opacity-95">
+        Taklukkan Arus, Ciptakan Cerita!
+      </p>
+    </div>
+
+    <div class="flex flex-col sm:flex-row items-center justify-center gap-3 w-full sm:w-auto pt-2">
+      <a href="#booking"
+         class="w-[78%] sm:w-auto inline-flex items-center justify-center gap-2 bg-gradient-to-r from-[#FF6A3D] to-[#E14F22] hover:from-[#E14F22] hover:to-[#C43D16] text-white font-bold px-7 py-3 rounded-full text-[15px] shadow-lg shadow-[#FF6A3D]/30 hover:-translate-y-0.5 transition-all duration-200">
+        <i class="fas fa-paper-plane text-sm"></i> Pesan Sekarang
+      </a>
+
+      <a href="#packages"
+         class="w-[78%] sm:w-auto inline-flex items-center justify-center gap-2 bg-white/10 backdrop-blur-md border border-white/20 hover:bg-white/20 text-white font-bold px-7 py-3 rounded-full text-[15px] transition-all duration-200">
+        <i class="fas fa-th-list text-sm text-amber-400"></i> Lihat Paket Wisata
+      </a>
+    </div>
+
+    <div class="grid grid-cols-3 gap-4 md:gap-12 pt-8 border-t border-white/10 w-full max-w-xl mx-auto">
+      <div class="text-center">
+        <p class="text-2xl sm:text-3xl font-black text-white leading-none">10+</p>
+        <p class="text-[10px] sm:text-xs text-slate-400 font-semibold uppercase tracking-wider mt-1.5">Tahun Pengalaman</p>
+      </div>
+      <div class="text-center">
+        <p class="text-2xl sm:text-3xl font-black text-white leading-none">15K+</p>
+        <p class="text-[10px] sm:text-xs text-slate-400 font-semibold uppercase tracking-wider mt-1.5">Pelanggan Puas</p>
+      </div>
+      <div class="text-center">
+        <p class="text-2xl sm:text-3xl font-black text-amber-400 leading-none">4.9</p>
+        <p class="text-[10px] sm:text-xs text-slate-400 font-semibold uppercase tracking-wider mt-1.5">Rating Bintang</p>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- WHY CHOOSE US -->
+<section id="why" class="py-20 bg-gradient-to-b from-slate-50 via-white to-white relative overflow-hidden">
+  <div class="why-blob why-blob--accent"></div>
+  <div class="why-blob why-blob--blue"></div>
+
+  <div class="max-w-7xl mx-auto px-5 relative">
+    <div class="text-center mb-14 reveal">
+      <span class="chip">KENAPA MEMILIH KAMI</span>
+      <h2 class="sec-title">Pengalaman <span>Terbaik</span> Bersama Kami</h2>
+      <p class="section-sub mt-3">Kami menghadirkan standar keamanan dan pelayanan terbaik untuk petualangan tak terlupakan Anda.</p>
+    </div>
+
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6 max-w-5xl mx-auto">
+      <div class="feature-card p-3 sm:p-8 rounded-xl text-center reveal flex flex-col items-center justify-center aspect-square overflow-hidden">
+        <span class="feature-num">01</span>
+        <div class="feature-icon feature-icon--accent">
+          <i class="fas fa-user-shield"></i>
+        </div>
+        <h3 class="font-bold text-xs sm:text-lg mb-1 sm:mb-2 text-[#0E5C68] leading-tight">Pemandu Profesional</h3>
+        <p class="text-xs sm:text-sm text-slate-600 line-clamp-2">Pemandu bersertifikat resmi yang menjamin keamanan dan keselamatan selama pengarungan.</p>
+      </div>
+
+      <div class="feature-card p-3 sm:p-8 rounded-xl text-center reveal flex flex-col items-center justify-center aspect-square overflow-hidden">
+        <span class="feature-num">02</span>
+        <div class="feature-icon feature-icon--blue">
+          <i class="fas fa-hard-hat"></i>
+        </div>
+        <h3 class="font-bold text-xs sm:text-lg mb-1 sm:mb-2 text-[#0E5C68] leading-tight">Peralatan Internasional</h3>
+        <p class="text-xs sm:text-sm text-slate-600 line-clamp-2">Helm, pelampung, dan perahu karet berkualitas tinggi dengan standar keamanan internasional.</p>
+      </div>
+
+      <div class="feature-card p-3 sm:p-8 rounded-xl text-center reveal flex flex-col items-center justify-center aspect-square overflow-hidden">
+        <span class="feature-num">03</span>
+        <div class="feature-icon feature-icon--accent">
+          <i class="fas fa-campground"></i>
+        </div>
+        <h3 class="font-bold text-xs sm:text-lg mb-1 sm:mb-2 text-[#0E5C68] leading-tight">Fasilitas Lengkap</h3>
+        <p class="text-xs sm:text-sm text-slate-600 line-clamp-2">Tempat bilas nyaman, makan siang lokal yang lezat, dan area parkir luas tersedia untuk Anda.</p>
+      </div>
+
+      <div class="feature-card p-3 sm:p-8 rounded-xl text-center reveal flex flex-col items-center justify-center aspect-square overflow-hidden">
+        <span class="feature-num">04</span>
+        <div class="feature-icon feature-icon--blue">
+          <i class="fas fa-tag"></i>
+        </div>
+        <h3 class="font-bold text-xs sm:text-lg mb-1 sm:mb-2 text-[#0E5C68] leading-tight">Harga Transparan</h3>
+        <p class="text-xs sm:text-sm text-slate-600 line-clamp-2">Harga terjangkau tanpa biaya tersembunyi. Apa yang Anda lihat adalah yang Anda bayar.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- tentang kami -->
+<section id="profil" class="py-20 bg-white overflow-hidden font-sans">
+  <div class="max-w-7xl mx-auto px-5">
+    <div class="grid lg:grid-cols-2 gap-12 items-center reveal">
+
+      <div class="hidden lg:block relative order-2 lg:order-1">
+        <img src="images/gallery-3.jpg" alt="Syifa Adventure Rafting Cisadane Bogor" class="w-full h-[380px] sm:h-[450px] object-cover rounded-3xl shadow-xl" onerror="this.src='images/placeholder.jpg'" />
+        <div class="absolute bottom-4 right-4 bg-white rounded-2xl shadow-xl p-4 sm:p-5 flex items-center gap-3">
+          <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-[#FF6A3D] to-[#C43D16] flex items-center justify-center text-white text-lg shrink-0">
+            <i class="fas fa-water"></i>
+          </div>
+          <div>
+            <p class="font-black text-[#0E5C68] text-lg leading-none">±12 KM</p>
+            <p class="text-[10px] text-slate-500 uppercase tracking-wide mt-1">Jalur Pengarungan</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="order-1 lg:order-2 flex flex-col justify-center">
+        
+        <div class="text-center mb-8 flex flex-col items-center">
+          <span class="chip bg-orange-100 text-[#FF6A3D] px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider inline-block">
+            PROFIL PERUSAHAAN
+          </span>
+          <h2 class="sec-title text-3xl sm:text-4xl font-black text-[#0E5C68] mt-4">
+            Tentang <span class="text-[#FF6A3D]">Kami</span>
+          </h2>
+        </div>
+
+        <div class="lg:hidden relative mb-8">
+          <img src="images/gallery-3.jpg" alt="Syifa Adventure Rafting Cisadane Bogor" class="w-full h-[300px] object-cover rounded-3xl shadow-xl" onerror="this.src='images/placeholder.jpg'" />
+          <div class="absolute bottom-4 right-4 bg-white rounded-2xl shadow-xl p-3 flex items-center gap-2.5">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-[#FF6A3D] to-[#C43D16] flex items-center justify-center text-white text-base shrink-0">
+              <i class="fas fa-water"></i>
+            </div>
+            <div>
+              <p class="font-black text-[#0E5C68] text-base leading-none">±12 KM</p>
+              <p class="text-[9px] text-slate-500 uppercase tracking-wide mt-1">Jalur Pengarungan</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="space-y-4 text-slate-600 leading-relaxed text-sm sm:text-base font-normal">
+          <p>
+            Syifa Adventure Rafting Cisadane Bogor adalah operator arung jeram (adventure rafting Cisadane) yang berlokasi di Kp. Cikalang, RT.002/RW.005, Jl. Muara Jaya, Kec. Caringin, Kab. Bogor, Jawa Barat 16730.
+          </p>
+          <p>
+            Kami merupakan pilihan terbaik untuk sahabat-sahabat yang ingin mencoba kegiatan wisata pengarungan jeram di Sungai Cisadane. Dengan jalur rafting sepanjang kurang lebih 12 km, ditemani pemandu profesional bersertifikat, teman-teman akan merasa aman, nyaman, dan puas sepanjang perjalanan.
+          </p>
+          <p>
+            Setelah pengarungan, nikmati snack, bajigur hangat, dan kelapa muda segar yang sudah menanti di garis finish — pengalaman yang bikin liburan rafting kamu di Bogor makin lengkap.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PACKAGES -->
+<section id="packages" class="py-20 bg-gradient-to-b from-slate-50 to-white overflow-hidden">
+  <div class="max-w-7xl mx-auto px-4 sm:px-5">
+
+    <div class="text-center mb-14 reveal">
+      <span class="chip">PAKET RAFTING</span>
+      <h2 class="sec-title">Pilih <span>Paket Petualangan</span> Anda</h2>
+      <p class="section-sub mt-3">
+        12 pilihan paket seru disesuaikan dengan kebutuhan dan budget Anda.
+      </p>
+    </div>
+
+    <div id="packageGrid"
+         class="grid grid-cols-2 sm:grid-cols-3 gap-4 sm:gap-6 items-stretch w-full max-w-4xl mx-auto">
+    </div>
+
+    <div class="text-center mt-8 sm:mt-12 reveal">
+      <a href="#all-packages" id="viewAllPackagesBtn"
+         class="inline-flex items-center justify-center gap-2 bg-gradient-to-r from-[#FF6A3D] to-[#E14F22] hover:from-[#E14F22] hover:to-[#C43D16] text-white font-bold px-7 py-3.5 rounded-full text-sm sm:text-[15px] shadow-lg shadow-[#FF6A3D]/30 hover:-translate-y-0.5 transition-all duration-200">
+        Lihat Semua Paket (12) <i class="fas fa-arrow-right text-xs"></i>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- SEMUA PAKET (halaman khusus, 12 paket lengkap) -->
+<section id="all-packages" style="display:none;" class="py-20 bg-gradient-to-b from-slate-50 to-white overflow-hidden">
+  <div class="max-w-7xl mx-auto px-4 sm:px-5">
+
+    <div class="text-center mb-10 sm:mb-14 reveal">
+      <span class="chip">SEMUA PAKET</span>
+      <h2 class="sec-title">12 <span>Paket Petualangan</span> Kami</h2>
+      <p class="section-sub mt-3">
+        Lihat semua pilihan paket rafting, outbound, offroad, hingga camping yang kami sediakan.
+      </p>
+    </div>
+
+    <div id="allPackagesGrid"
+         class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3 sm:gap-5 items-stretch w-full max-w-6xl mx-auto">
+    </div>
+
+    <div class="mt-10 sm:mt-14 text-center reveal">
+      <a href="#home" id="backToPackagesBtn" class="inline-flex items-center gap-2 bg-white border border-slate-200 text-[#0E5C68] font-semibold text-sm px-4 py-2 rounded-full shadow-sm hover:border-[#FF6A3D] hover:text-[#FF6A3D] hover:-translate-x-0.5 transition-all duration-200">
+        <i class="fas fa-arrow-left text-xs"></i> Kembali
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- MODAL -->
+<div id="modal" class="modal-bg" onclick="if(event.target===this)closeModal()">
+  <div class="modal-content">
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<!-- GALLERY -->
+<section id="gallery" class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-5">
+    <div class="text-center mb-14 reveal">
+      <span class="chip">GALERI</span>
+      <h2 class="sec-title">Momen <span>Keseruan</span> Kami</h2>
+      <p class="section-sub mt-3">Dokumentasi keseruan para peserta yang telah menaklukkan arus bersama kami.</p>
+    </div>
+
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 reveal">
+      <div class="gallery-item"><img src="images/gallery-1.jpg" alt="" onerror="this.src='images/placeholder.jpg'" loading="lazy" onclick="openLightbox(0)"></div>
+      <div class="gallery-item"><img src="images/gallery-2.jpg" alt="" onerror="this.src='images/placeholder.jpg'" loading="lazy" onclick="openLightbox(1)"></div>
+      <div class="gallery-item"><img src="images/gallery-3.jpg" alt="" onerror="this.src='images/placeholder.jpg'" loading="lazy" onclick="openLightbox(2)"></div>
+      <div class="gallery-item"><img src="images/rp1.jpg" alt="" onerror="this.src='images/placeholder.jpg'" loading="lazy" onclick="openLightbox(3)"></div>
+      <div class="gallery-item"><img src="images/rp2.jpg" alt="" onerror="this.src='images/placeholder.jpg'" loading="lazy" onclick="openLightbox(4)"></div>
+      <div class="gallery-item"><img src="images/rp3.jpg" alt="" onerror="this.src='images/placeholder.jpg'" loading="lazy" onclick="openLightbox(5)"></div>
+      <div class="gallery-item"><img src="images/rp4.jpg" alt="" onerror="this.src='images/placeholder.jpg'" loading="lazy" onclick="openLightbox(6)"></div>
+      <div class="gallery-item"><img src="images/rp5.jpg" alt="" onerror="this.src='images/placeholder.jpg'" loading="lazy" onclick="openLightbox(7)"></div>
+    </div>
+  </div>
+</section>
+
+<!-- LIGHTBOX GALLERY -->
+<div id="lightbox" class="modal-bg" onclick="if(event.target===this)closeLightbox()">
+  <div class="lightbox-content">
+    <button onclick="closeLightbox()" class="lightbox-close"><i class="fas fa-times"></i></button>
+    <button onclick="changeLightbox(-1)" class="lightbox-nav lightbox-prev"><i class="fas fa-chevron-left"></i></button>
+    <img id="lightboxImg" src="" alt="" class="lightbox-img" />
+    <button onclick="changeLightbox(1)" class="lightbox-nav lightbox-next"><i class="fas fa-chevron-right"></i></button>
+  </div>
+</div>
+
+<!-- TESTIMONI -->
+<section id="testimoni" class="py-20 bg-gradient-to-br from-[#0E5C68] to-[#146672] text-white relative overflow-hidden">
+  <div class="absolute top-0 left-0 w-full h-16 bg-white" style="clip-path: polygon(0 0,100% 0,100% 30%,0 100%);"></div>
+  <div class="max-w-3xl mx-auto px-5 pt-14">
+    <div class="text-center mb-14 reveal">
+      <span class="chip !bg-white/20 !text-red-200">TESTIMONI</span>
+      <h2 class="sec-title !text-white">Apa Kata <span class="!text-red-400">Mereka</span>?</h2>
+      <p class="text-blue-100 mt-3">Cerita nyata dari peserta yang sudah merasakan keseruan bersama kami.</p>
+    </div>
+
+    <div class="relative reveal">
+      <div id="testiTrack" class="testimonial-track flex gap-4 overflow-x-auto snap-x snap-mandatory no-scrollbar scroll-smooth px-4">
+        <!-- diisi JS -->
+      </div>
+      <div class="flex items-center justify-center gap-4 mt-4">
+        <button onclick="changeTesti(-1)" class="w-11 h-11 rounded-full bg-white/10 hover:bg-[#FF6A3D] transition flex items-center justify-center"><i class="fas fa-chevron-left"></i></button>
+        <div id="testiDots" class="flex gap-2"></div>
+        <button onclick="changeTesti(1)" class="w-11 h-11 rounded-full bg-white/10 hover:bg-[#FF6A3D] transition flex items-center justify-center"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- BOOKING FORM -->
+<section id="booking" class="py-20 bg-white">
+  <div class="max-w-6xl mx-auto px-5">
+    <div class="text-center mb-12 reveal">
+      <span class="chip">FORM PEMESANAN</span>
+      <h2 class="sec-title">Booking <span>Mudah & Cepat</span></h2>
+      <p class="section-sub mt-3">Isi form berikut, lalu kirim otomatis via WhatsApp. Kami akan segera konfirmasi!</p>
+    </div>
+
+    <div class="grid lg:grid-cols-5 gap-8 reveal">
+      <div class="lg:col-span-3 bg-white rounded-3xl shadow-xl border border-slate-100 p-5 sm:p-8">
+        <form id="bookingForm" onsubmit="submitBooking(event)">
+          <div class="grid sm:grid-cols-2 gap-3 sm:gap-5">
+            <div>
+              <label class="form-label">Nama Lengkap <span class="text-[#FF6A3D]">*</span></label>
+              <input type="text" id="nama" class="form-input" placeholder="Masukkan nama lengkap" required />
+            </div>
+            <div>
+              <label class="form-label">Nomor WhatsApp <span class="text-[#FF6A3D]">*</span></label>
+              <input type="tel" id="wa" class="form-input" placeholder="08xxxxxxxxxx" required />
+            </div>
+            <div>
+              <label class="form-label">Pilih Paket <span class="text-[#FF6A3D]">*</span></label>
+              <select id="paket" class="form-input" required onchange="updateTotal()">
+                <option value="">-- Pilih Paket --</option>
+              </select>
+            </div>
+            <div>
+              <label class="form-label">Jumlah Orang <span class="text-[#FF6A3D]">*</span></label>
+              <input type="number" id="jumlah" class="form-input" min="1" value="1" required oninput="updateTotal()" />
+            </div>
+          </div>
+          <div class="mt-3 sm:mt-5">
+            <label class="form-label">Catatan Tambahan</label>
+            <textarea id="catatan" class="form-input" rows="2" placeholder="Permintaan khusus, tanggal main, dll"></textarea>
+          </div>
+
+          <div class="mt-4 sm:mt-6 grid grid-cols-2 gap-2.5 sm:gap-4">
+            <div class="px-3 py-2.5 sm:p-5 rounded-2xl bg-gradient-to-r from-[#146672] to-[#0E5C68] text-white flex flex-col justify-center">
+              <p class="text-[9px] sm:text-xs text-blue-200 uppercase leading-none">Total Harga</p>
+              <p id="totalHarga" class="text-sm sm:text-2xl md:text-3xl font-black mt-1 leading-tight truncate">Rp 0</p>
+            </div>
+            <button type="submit" class="btn-primary !py-2.5 sm:!py-[15px] !px-2 text-[11px] sm:text-base flex items-center justify-center gap-1.5 text-center leading-tight">
+              <i class="fab fa-whatsapp text-base sm:text-xl shrink-0"></i> <span>Kirim WhatsApp</span>
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <div class="lg:col-span-2 flex flex-col gap-4">
+        <div class="bg-gradient-to-br from-[#FF6A3D] to-[#C43D16] text-white p-4 sm:p-6 rounded-2xl shadow-xl">
+          <h3 class="font-bold text-base sm:text-lg flex items-center gap-2 mb-2 sm:mb-4"><i class="fas fa-info-circle"></i> Info Pemesanan</h3>
+          <ul class="space-y-1.5 sm:space-y-3 text-xs sm:text-sm">
+            <li class="flex gap-2"><i class="fas fa-check-circle text-yellow-300 mt-0.5"></i>Harga sudah termasuk peralatan safety & pemandu.</li>
+            <li class="flex gap-2"><i class="fas fa-check-circle text-yellow-300 mt-0.5"></i>Harga yang tercantum hanya untuk 1 orang.</li>
+            <li class="flex gap-2"><i class="fas fa-check-circle text-yellow-300 mt-0.5"></i>Minimal 5 orang per perahu.</li>
+            <li class="flex gap-2"><i class="fas fa-check-circle text-yellow-300 mt-0.5"></i>Bisa Penambahan jumlah anggota maksimal diajukan H-2 sebelum hari pelaksanaan.</li>
+            <li class="flex gap-2"><i class="fas fa-check-circle text-yellow-300 mt-0.5"></i>Asuransi kecelakaan ringan sudah termasuk.</li>
+          </ul>
+        </div>
+        <div class="bg-blue-50 border-2 border-blue-100 p-4 sm:p-6 rounded-2xl">
+          <h3 class="font-bold text-base sm:text-lg text-[#0E5C68] mb-2 sm:mb-3 flex items-center gap-2"><i class="fas fa-headset"></i> Butuh Bantuan?</h3>
+          <p class="text-xs sm:text-sm text-slate-600 mb-2 sm:mb-3">Tim support kami siap melayani 24/7 untuk pertanyaan seputar paket & jadwal.</p>
+          <a href="https://wa.me/6289512559848" target="_blank" class="text-[#E14F22] font-semibold text-xs sm:text-sm hover:underline"><i class="fab fa-whatsapp"></i> Chat Admin Sekarang</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-16 sm:py-20 bg-gradient-to-b from-white to-slate-100">
+  <div class="max-w-7xl mx-auto px-5">
+    <div class="text-center mb-8 sm:mb-12 reveal">
+      <span class="chip">KONTAK & LOKASI</span>
+      <h2 class="sec-title">Kunjungi <span>Basecamp</span> Kami</h2>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 sm:gap-8 reveal w-full">
+      <div class="space-y-2.5 sm:space-y-3 w-full min-w-0">
+
+        <div class="bg-white p-3.5 sm:p-4 rounded-2xl shadow-md flex gap-3 items-start">
+          <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br from-blue-600 to-blue-800 flex items-center justify-center text-white text-sm sm:text-base shadow-lg shrink-0">
+            <i class="fas fa-phone"></i>
+          </div>
+          <div class="min-w-0">
+            <h4 class="font-bold text-[#0E5C68] text-xs sm:text-sm">Nomor Operasional</h4>
+            <p class="text-[11px] sm:text-xs text-slate-600 mt-0.5">+62 895-1255-9848 (Admin)</p>
+            <p class="text-[11px] sm:text-xs text-slate-600">+62 895-1255-9848 (Reservasi)</p>
+          </div>
+        </div>
+
+        <div class="bg-white p-3.5 sm:p-4 rounded-2xl shadow-md flex gap-3 items-start">
+          <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br from-[#FF6A3D] to-[#C43D16] flex items-center justify-center text-white text-sm sm:text-base shadow-lg shrink-0">
+            <i class="fas fa-clock"></i>
+          </div>
+          <div class="min-w-0">
+            <h4 class="font-bold text-[#0E5C68] text-xs sm:text-sm">Jam Operasional</h4>
+            <p class="text-[11px] sm:text-xs text-slate-600 mt-0.5">Senin - Minggu : 07:00 - 18:00 WIB</p>
+          </div>
+        </div>
+
+        <div class="bg-white p-3.5 sm:p-4 rounded-2xl shadow-md flex gap-3 items-start">
+          <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br from-blue-600 to-blue-800 flex items-center justify-center text-white text-sm sm:text-base shadow-lg shrink-0">
+            <i class="fas fa-envelope"></i>
+          </div>
+          <div class="min-w-0 pr-2">
+            <h4 class="font-bold text-[#0E5C68] text-xs sm:text-sm">Email & Sosmed</h4>
+            <div class="flex gap-2 sm:gap-3 mt-2 sm:mt-3">
+              <a href="https://instagram.com/raftingbogor_syifaadventure" target="_blank" class="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-red-500 text-white flex items-center justify-center hover:bg-red-700 text-sm"><i class="fab fa-instagram"></i></a>
+              <a href="https://facebook.com/NAMA_FACEBOOK_KAMU" target="_blank" class="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-blue-600 text-white flex items-center justify-center hover:bg-blue-800 text-sm"><i class="fab fa-facebook-f"></i></a>
+              <a href="https://tiktok.com/@rafting_syifaadventure" target="_blank" class="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-slate-800 text-white flex items-center justify-center hover:bg-black text-sm"><i class="fab fa-tiktok"></i></a>
+              <a href="https://youtube.com/@raftingbogorsyifaadventure" target="_blank" class="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-red-600 text-white flex items-center justify-center hover:bg-red-800 text-sm"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="relative w-full h-[220px] sm:h-[350px] rounded-2xl overflow-hidden shadow-md border border-slate-100">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3962.4632833077755!2d106.81488347461937!3d-6.71319999328243!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69cd0b57d561f7%3A0xcaaccbdca22b3a51!2sRafting%20Bogor%2C%20Arung%20jeram%20Cisadane%20(Syifa%20adventure)!5e0!3m2!1sid!2sid!4v1719900000000!5m2!1sid!2sid"
+          class="w-full h-full border-0"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-[#072B30] text-slate-400 pt-16 pb-8 border-t border-white/5">
+
+  <div class="max-w-7xl mx-auto px-6 lg:px-8">
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-12 lg:gap-16 pb-12 border-b border-white/5">
+
+      <!-- Logo -->
+      <div class="space-y-5">
+
+        <a href="#home" class="flex items-center gap-3 text-white">
+          <img src="images/logo.png" alt="Logo Rafting Syifa" class="w-10 h-10 object-contain" onerror="this.src='images/placeholder.jpg'" />
+          <div class="flex flex-col">
+            <span class="text-base font-black tracking-wider uppercase leading-none">
+              Rafting Syifa
+            </span>
+            <span class="text-[9px] font-bold tracking-[0.25em] text-red-400 uppercase">
+              Adventure
+            </span>
+          </div>
+        </a>
+
+        <p class="text-sm leading-8 text-slate-400">
+          Penyedia jasa wisata arung jeram terbaik di Sungai
+          Cisadane Bogor dengan standar keamanan internasional.
+          Petualangan seru, aman, dan tak terlupakan bersama
+          keluarga maupun tim Anda.
+        </p>
+
+        <div class="flex gap-3 pt-2">
+          <a href="https://instagram.com/NAMA_INSTAGRAM_KAMU" target="_blank" class="w-10 h-10 rounded-lg bg-white/5 hover:bg-red-500 hover:text-white flex items-center justify-center transition duration-300">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="https://facebook.com/NAMA_FACEBOOK_KAMU" target="_blank" class="w-10 h-10 rounded-lg bg-white/5 hover:bg-blue-600 hover:text-white flex items-center justify-center transition duration-300">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="https://tiktok.com/@NAMA_TIKTOK_KAMU" target="_blank" class="w-10 h-10 rounded-lg bg-white/5 hover:bg-black hover:text-white flex items-center justify-center transition duration-300">
+            <i class="fab fa-tiktok"></i>
+          </a>
+          <a href="https://youtube.com/@NAMA_YOUTUBE_KAMU" target="_blank" class="w-10 h-10 rounded-lg bg-white/5 hover:bg-red-600 hover:text-white flex items-center justify-center transition duration-300">
+            <i class="fab fa-youtube"></i>
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Navigasi -->
+      <div class="space-y-5 md:justify-self-center">
+        <h4 class="text-white font-bold text-sm uppercase tracking-wider border-l-2 border-[#FF6A3D] pl-3">
+          Navigasi
+        </h4>
+
+        <ul class="space-y-3 text-sm">
+          <li>
+            <a href="#home" class="hover:text-white transition flex items-center gap-2">
+              <i class="fas fa-chevron-right text-[10px] text-[#FF6A3D]"></i>
+              Home
+            </a>
+          </li>
+          <li>
+            <a href="#packages" class="hover:text-white transition flex items-center gap-2">
+              <i class="fas fa-chevron-right text-[10px] text-[#FF6A3D]"></i>
+              Paket Wisata
+            </a>
+          </li>
+          <li>
+            <a href="#why" class="hover:text-white transition flex items-center gap-2">
+              <i class="fas fa-chevron-right text-[10px] text-[#FF6A3D]"></i>
+              Kenapa Kami
+            </a>
+          </li>
+          <li>
+            <a href="#gallery" class="hover:text-white transition flex items-center gap-2">
+              <i class="fas fa-chevron-right text-[10px] text-[#FF6A3D]"></i>
+              Galeri Foto
+            </a>
+          </li>
+          <li>
+            <a href="#testimoni" class="hover:text-white transition flex items-center gap-2">
+              <i class="fas fa-chevron-right text-[10px] text-[#FF6A3D]"></i>
+              Testimoni
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Hubungi -->
+      <div class="space-y-5">
+        <h4 class="text-white font-bold text-sm uppercase tracking-wider border-l-2 border-[#FF6A3D] pl-3">
+          Hubungi Kami
+        </h4>
+
+        <ul class="space-y-4 text-sm">
+          <li class="flex items-start gap-3">
+            <i class="fas fa-map-marker-alt text-[#FF6A3D] mt-1"></i>
+            <span>
+              Jl. Raya Sungai Arus No. 88, Caringin,
+              Kabupaten Bogor, Jawa Barat 16730
+            </span>
+          </li>
+          <li class="flex items-center gap-3">
+            <i class="fas fa-phone-alt text-[#FF6A3D]"></i>
+            <a href="https://wa.me/6281234567890"
+               target="_blank"
+               class="hover:text-white transition">
+              +62 812-3456-7890
+            </a>
+          </li>
+          <li class="flex items-center gap-3">
+            <i class="fas fa-envelope text-[#FF6A3D]"></i>
+            <a href="mailto:@raftingsyifaadventure.com" class="hover:text-white transition">info@raftingsyifaadventure.com</a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Bottom Footer -->
+    <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+      <p class="text-center sm:text-left">
+        &copy; 2026
+        <span class="text-slate-300 font-semibold">
+          Rafting Syifa Adventure
+        </span>.
+        All rights reserved.
+      </p>
+
+      <div class="flex gap-6">
+        <a href="#" class="hover:text-white transition">
+          Privacy Policy
+        </a>
+        <a href="#" class="hover:text-white transition">
+          Terms of Service
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+</footer>
+
+<!-- Floating WA -->
+<a href="https://wa.me/6289512559848" target="_blank" class="wa-float"><i class="fab fa-whatsapp"></i></a>
+
+<!-- FIX: script sekarang dipanggil dari file eksternal script.js
+     supaya edit di script.js benar-benar kepakai -->
+<script src="script.js"></script>
+
+</body>
+</html>
