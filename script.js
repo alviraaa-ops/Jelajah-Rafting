@@ -156,7 +156,7 @@ function closeModal(){ document.getElementById('modal').classList.remove('active
 // ============ TESTIMONIALS ============
 const testi = [
   { name:"Ahmad Rizky", rating:5, text:"Pengalaman luar biasa! Pemandu ramah dan profesional, peralatan lengkap, dan yang pasti seru banget. Recommended untuk outing kantor!", avatar:"AR" },
-  { name:"Siti Nurhaliza", rating:5, text:"Awalnya takut, tapi setelah coba ternyata nagih! Anak-anak senang banget, keamanan dijaga ketat. Thank you Rafting Syifa!", avatar:"SN" },
+{ name:"Siti Nurhaliza", rating:5, text:"Awalnya takut, tapi setelah coba ternyata nagih! Anak-anak senang banget, keamanan dijaga ketat. Thank you Jelajah Rafting!", avatar:"SN" },
   { name:"Budi Santoso", rating:5, text:"Harga sangat worth it, fasilitas lengkap tidak ada biaya tambahan. Foto-foto juga bagus banget, sudah termasuk. Pasti balik lagi!", avatar:"BS" },
   { name:"Dewi Lestari", rating:5, text:"Seru abis! Arusnya mantap tapi tetap aman karena pemandu sangat berpengalaman. Makan siangnya juga enak banget, puas!", avatar:"DL" },
   { name:"Rendi Pratama", rating:5, text:"Spotnya instagramable, cocok buat yang suka foto. Tim dokumentasi mereka juga jago. Paket private-nya worth banget!", avatar:"RP" }
@@ -281,7 +281,7 @@ function submitBooking(e){
 
   const paket = packages.find(p=>p.id==paketId);
   const total = paket.price * parseInt(jumlah);
-  const msg = `Halo Admin Rafting Syifa Adventure, saya ingin booking paket rafting. Berikut datanya:%0A%0A`+
+const msg = `Halo Admin Jelajah Rafting Adventure, saya ingin booking paket rafting. Berikut datanya:%0A%0A`+
               `- Nama: ${nama}%0A`+
               `- No. WA: ${wa}%0A`+
               `- Paket: ${paket.name}%0A`+
