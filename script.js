@@ -12,77 +12,77 @@ const packages = [
     img:"images/gallery-2.jpg",
     tag:"HEMAT",
     desc:"Rafting seru dengan tambahan welcome drink, snack tradisional, dan kelapa muda segar setelah pengarungan.",
-    includes:["Rafting trip 12 km sungai cisadane","Instruktur & tim rescue","Helmet, Pelampung, Dayung,","Welcome Drink","Snack Tradisional","Kelapa Muda","Local Transport","Gazebo","toilet & ruang bilas","Free Live musik / Karaoke","Asuransi Pengobatan Ringan"]
+    include:["Rafting trip 12 km sungai cisadane","Instruktur & tim rescue","Helmet, Pelampung, Dayung,","Welcome Drink","Snack Tradisional","Kelapa Muda","Local Transport","Gazebo","toilet & ruang bilas","Free Live musik / Karaoke","Asuransi Pengobatan Ringan"]
   },
   {
     id:3, name:"Paket Rafting Special", price:250000,
     img:"images/gallery-3.jpg",
     tag:"SPECIAL",
     desc:"Paket lengkap dengan makan siang, snack, dan kelapa muda — pengalaman rafting paling memuaskan.",
-    includes:["Rafting trip 12 km sungai cisadane","Instruktur & tim rescue","Helmet, Pelampung, Dayung,","Welcome Drink","Snack Tradisional","Makan 1x","Kelapa Muda","Local Transport","Gazebo","toilet & ruang bilas","Free Live musik / Karaoke","Asuransi Pengobatan Ringan"]
+    include:["Rafting trip 12 km sungai cisadane","Instruktur & tim rescue","Helmet, Pelampung, Dayung,","Welcome Drink","Snack Tradisional","Makan 1x","Kelapa Muda","Local Transport","Gazebo","toilet & ruang bilas","Free Live musik / Karaoke","Asuransi Pengobatan Ringan"]
   },
   {
     id:4, name:"Paket Outbound Fun Games", price:150000,
     img:"images/gallery-4.jpg",
     tag:"FUN GAMES",
     desc:"Rangkaian permainan seru untuk kebersamaan tim, lengkap dengan instruktur dan perlengkapan lapangan.",
-    includes:["Design program fun games","Master game","All equipment & Accessories","Sound system untuk kegiatan lapangan","Mineral Water","Souvenir eksklusif","Medical asisten"]
+    include:["Design program fun games","Master game","All equipment & Accessories","Sound system untuk kegiatan lapangan","Mineral Water","Souvenir eksklusif","Medical asisten"]
   },
   {
     id:5, name:"Paket Outbound Fun Team Building", price:250000,
     img:"images/gallery-5.jpg",
     tag:"FUN TEAM BUILDING",
     desc:"Program team building lengkap dengan review & debrief, cocok untuk mempererat kekompakan tim perusahaan.",
-    includes:["Design program fun games","Master game","All equipment & Accessories","Review program","De brief","Sound system untuk kegiatan lapangan","Mineral Water","Medical asisten"]
+    include:["Design program fun games","Master game","All equipment & Accessories","Review program","De brief","Sound system untuk kegiatan lapangan","Mineral Water","Medical asisten"]
   },
   {
     id:6, name:"Paket Tracking Curug Cikaracak", price:230000,
     img:"images/gallery-6.jpg",
     tag:"TRACKING",
     desc:"Jelajahi keindahan Curug Cikaracak lewat trek alam, lengkap dengan makan siang dan live musik karaoke.",
-    includes:["Trasportasi","Tiket masuk curug","Snack dan air mineral","kamar bilas & toilet","Gazebo","Makan siang 1x","Live musik karaoke"]
+    include:["Trasportasi","Tiket masuk curug","Snack dan air mineral","kamar bilas & toilet","Gazebo","Makan siang 1x","Live musik karaoke"]
   },
   {
     id:7, name:"Paket Paint Ball 40 Peluru", price:170000,
     img:"images/gallery-7.jpg",
     tag:"PAINT BALL",
     desc:"Rasakan sensasi perang-perangan seru dengan senjata tipmen 98 dan 40 peluru per orang di war area yang menantang.",
-    includes:["Instructure","Senjata tipmen 98 custome semi otomatic","Seragam, Helmet, Body vest","40 butir peluru per senjata","Seting war area ( barikade, jaring)","Mineral water","Smoke effect (bom asap)"]
+    include:["Instructure","Senjata tipmen 98 custome semi otomatic","Seragam, Helmet, Body vest","40 butir peluru per senjata","Seting war area ( barikade, jaring)","Mineral water","Smoke effect (bom asap)"]
   },
   {
     id:8, name:"Paket Paint Ball 30 Peluru", price:150000,
     img:"images/gallery-8.jpg",
     tag:"PAINT BALL",
     desc:"Keseruan paint ball dengan 30 peluru per orang, lengkap dengan seragam dan perlengkapan safety.",
-    includes:["Instructure","Senjata tipmen 98 custome semi otomatic","Seragam, Helmet, Body vest","30 butir peluru per senjata","Seting war area ( barikade, jaring)","Mineral water","Smoke effect (bom asap)"]
+    include:["Instructure","Senjata tipmen 98 custome semi otomatic","Seragam, Helmet, Body vest","30 butir peluru per senjata","Seting war area ( barikade, jaring)","Mineral water","Smoke effect (bom asap)"]
   },
   {
     id:9, name:"Paket ATV Adventure 25", price:175000,
     img:"images/gallery-9.jpg",
     tag:"ATV",
     desc:"Pacu adrenalin naik ATV selama 25 menit menyusuri jalur off-road yang menantang.",
-    includes:["Air mineral","Atv Duration 25 Menit"]
+    include:["Air mineral","Atv Duration 25 Menit"]
   },
   {
     id:10, name:"Paket ATV Adventure 50", price:300000,
     img:"images/gallery-10.jpg",
     tag:"ATV",
     desc:"Sensasi berkendara ATV lebih lama, 50 menit, untuk pengalaman off-road yang lebih puas.",
-    includes:["Air mineral","Atv Duration 50 Menit"]
+    include:["Air mineral","Atv Duration 50 Menit"]
   },
   {
     id:11, name:"Paket Jungle Offroad Adventure", price:370000,
     img:"images/gallery-11.jpg",
     tag:"OFFROAD",
     desc:"Petualangan offroad seru naik Land Rover menyusuri jalur hutan, minimal 7 orang per mobil.",
-    includes:["Mobil Lan Rover","Tiket Retribusi Jalur Road","1 mobil 7 orang","Mineral Water","Minimum Order 7 orang","Rest Area (Track off road","toilet"]
+    include:["Mobil Lan Rover","Tiket Retribusi Jalur Road","1 mobil 7 orang","Mineral Water","Minimum Order 7 orang","Rest Area (Track off road",]
   },
   {
     id:12, name:"Paket Camping Ceria", price:350000,
     img:"images/gallery-12.jpg",
     tag:"CAMPING",
     desc:"Nikmati malam seru berkemah lengkap dengan tenda, api unggun, dan live musik karaoke.",
-    includes:["Tenda dome isi 3 orang","sleeping bag","matras","3x makan","2x coffe break","Gajebo / lesehan","Kamar bilas","Api unggun","Sound music / karaoke"]
+    include:["Tenda dome isi 3 orang","sleeping bag","matras","3x makan","2x coffe break","Gajebo /lesehan","Api unggun","Sound music / karaoke"]
   },
 ];
 
@@ -156,10 +156,11 @@ function closeModal(){ document.getElementById('modal').classList.remove('active
 // ============ TESTIMONIALS ============
 const testi = [
   { name:"Ahmad Rizky", rating:5, text:"Pengalaman luar biasa! Pemandu ramah dan profesional, peralatan lengkap, dan yang pasti seru banget. Recommended untuk outing kantor!", avatar:"AR" },
-{ name:"Siti Nurhaliza", rating:5, text:"Awalnya takut, tapi setelah coba ternyata nagih! Anak-anak senang banget, keamanan dijaga ketat. Thank you Jelajah Rafting!", avatar:"SN" },
+  { name:"Siti Nurhaliza", rating:5, text:"Awalnya takut, tapi setelah coba ternyata nagih! Anak-anak senang banget, keamanan dijaga ketat. Thank you Jelajah Rafting!", avatar:"SN" },
   { name:"Budi Santoso", rating:5, text:"Harga sangat worth it, fasilitas lengkap tidak ada biaya tambahan. Foto-foto juga bagus banget, sudah termasuk. Pasti balik lagi!", avatar:"BS" },
   { name:"Dewi Lestari", rating:5, text:"Seru abis! Arusnya mantap tapi tetap aman karena pemandu sangat berpengalaman. Makan siangnya juga enak banget, puas!", avatar:"DL" },
-  { name:"Rendi Pratama", rating:5, text:"Spotnya instagramable, cocok buat yang suka foto. Tim dokumentasi mereka juga jago. Paket private-nya worth banget!", avatar:"RP" }
+  { name:"Rendi Pratama", rating:5, text:"Spotnya instagramable, cocok buat yang suka foto. Tim dokumentasi mereka juga jago. Semua paketnya worth banget!", avatar:"RP" },
+  { name:"Kirana Amiranda", rating:5, text:"Wajib cobain rafting disini, whort it banget lain kali bakal kesini lagi si. Pemandunya juga ramah dan asik asik banget ", avatar:"KA" },
 ];
 
 let testiIdx = 0;
@@ -170,7 +171,8 @@ const avatarColors = [
   "from-blue-500 to-blue-700",
   "from-emerald-500 to-emerald-700",
   "from-purple-500 to-purple-700",
-  "from-amber-500 to-amber-700"
+  "from-amber-500 to-amber-700",
+  "from-emerald-500 to-emerald-700",
 ];
 
 testi.forEach((t, i) => {
@@ -290,8 +292,6 @@ const msg = `Halo Admin Jelajah Rafting Adventure, saya ingin booking paket raft
               `- Total Harga: Rp ${total.toLocaleString('id-ID')}`;
   window.open(`https://wa.me/6289512559848?text=${msg}`, '_blank');
 
-  // Kosongkan lagi form setelah data terkirim, supaya kalau user balik ke web
-  // form-nya sudah bersih lagi (tidak menyisakan data pesanan sebelumnya)
   document.getElementById('bookingForm').reset();
   updateTotal();
 }
@@ -327,20 +327,12 @@ function closeMobileMenu(){
 }
 
 // ============ NAVIGASI PER-SECTION ============
-// Daftar semua section utama di halaman (id-nya). Footer TIDAK dimasukkan
-// di sini karena footer memang harus selalu kelihatan di semua tampilan.
-// "all-packages" ikut dimasukkan supaya halaman "Lihat Semua Paket" juga
-// otomatis disembunyikan lagi saat user pindah ke section lain.
 const allSectionIds = ['home','why','profil','packages','gallery','testimoni','booking','contact','all-packages'];
 
 function showOnlySection(targetId){
   allSectionIds.forEach(id => {
     const el = document.getElementById(id);
     if (!el) return;
-
-    // "all-packages" adalah halaman terpisah: hanya boleh tampil kalau
-    // memang sedang dituju. Ia TIDAK ikut ditampilkan saat targetId
-    // "home" (beda dari section normal lain yang semuanya tampil di home).
     if (id === 'all-packages') {
       el.style.display = (targetId === 'all-packages') ? '' : 'none';
       return;
@@ -358,9 +350,6 @@ function showOnlySection(targetId){
   }
 }
 
-// Terapkan ke semua link di navbar desktop & menu mobile (termasuk tombol
-// "Pesan Sekarang" di navbar). Link lain di luar navbar (misal tombol
-// "Pilih Paket" di modal, atau link di footer) tetap scroll biasa seperti semula.
 document.querySelectorAll('#mainNavbar a[href^="#"], #mobileMenu a[href^="#"]').forEach(link => {
   link.addEventListener('click', (e) => {
     e.preventDefault();
@@ -370,7 +359,6 @@ document.querySelectorAll('#mainNavbar a[href^="#"], #mobileMenu a[href^="#"]').
   });
 });
 
-// Tombol "Lihat Semua Paket" & "Kembali" di halaman semua paket
 const viewAllPackagesBtn = document.getElementById('viewAllPackagesBtn');
 if (viewAllPackagesBtn) {
   viewAllPackagesBtn.addEventListener('click', (e) => {
@@ -387,8 +375,6 @@ if (backToPackagesBtn) {
   });
 }
 
-// Sinkronkan tampilan dengan tombol Back/Forward browser juga (bukan cuma
-// klik menu navbar), supaya user bisa "kembali" pakai tombol back browser.
 window.addEventListener('popstate', () => {
   const hash = window.location.hash ? window.location.hash.slice(1) : 'home';
   showOnlySection(allSectionIds.includes(hash) ? hash : 'home');
