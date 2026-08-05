@@ -4,9 +4,6 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Jelajah Rafting - Taklukkan Arus, Ciptakan Cerita!</title>
-
-  <!-- PENTING: Tailwind CDN dimuat DULUAN, baru style.css.
-       Supaya CSS custom kita yang menang kalau ada bentrok class. -->
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
   <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -20,7 +17,7 @@
     <div class="flex items-center justify-between">
 
       <a href="#home" class="flex items-center gap-3 text-white shrink-0">
-<img src="images/logo.png" alt="Logo Jelajah Rafting" class="w-11 h-11 object-contain" onerror="this.src='images/placeholder.jpg'" />
+        <img src="images/logo.png" alt="Logo Jelajah Rafting" class="w-11 h-11 object-contain" onerror="this.src='images/placeholder.jpg'" />
         <div class="flex flex-col leading-none">
           <span class="font-display text-[15px] font-bold tracking-[0.02em] uppercase leading-none">Jelajah <span class="text-amber-400">Rafting</span></span>
           <span class="text-[9px] font-semibold tracking-[0.35em] text-white/50 uppercase mt-1">Adventure</span>
@@ -171,7 +168,7 @@
   </div>
 </section>
 
-<!-- tentang kami -->
+      <!-- tentang kami -->
 <section id="profil" class="py-20 bg-white overflow-hidden font-sans">
   <div class="max-w-7xl mx-auto px-5">
     <div class="grid lg:grid-cols-2 gap-12 items-start reveal">
@@ -227,7 +224,7 @@
   </div>
 </section>
 
-<!-- PACKAGES -->
+        <!-- PACKAGES -->
 <section id="packages" class="py-20 bg-gradient-to-b from-slate-50 to-white overflow-hidden">
   <div class="max-w-7xl mx-auto px-4 sm:px-5">
 
@@ -253,7 +250,7 @@
   </div>
 </section>
 
-<!-- SEMUA PAKET (halaman khusus, 12 paket lengkap) -->
+         <!-- SEMUA PAKET  -->
 <section id="all-packages" style="display:none;" class="py-20 bg-gradient-to-b from-slate-50 to-white overflow-hidden">
   <div class="max-w-7xl mx-auto px-4 sm:px-5">
 
@@ -279,14 +276,14 @@
 </section>
 
 
-<!-- MODAL -->
+        <!-- MODAL -->
 <div id="modal" class="modal-bg" onclick="if(event.target===this)closeModal()">
   <div class="modal-content">
     <div id="modalBody"></div>
   </div>
 </div>
 
-<!-- GALLERY -->
+        <!-- GALLERY -->
 <section id="gallery" class="py-20 bg-white">
   <div class="max-w-7xl mx-auto px-5">
     <div class="text-center mb-14 reveal">
@@ -367,7 +364,7 @@
             <div>
               <label class="form-label">Pilih Paket <span class="text-[#FF6A3D]">*</span></label>
               <select id="paket" class="form-input" required onchange="updateTotal()">
-                <option value="">-- Pilih Paket --</option>
+                <option value=""></option>
               </select>
             </div>
             <div>
@@ -431,7 +428,7 @@
           <div class="min-w-0">
             <h4 class="font-bold text-[#0E5C68] text-xs sm:text-sm">Nomor Operasional</h4>
             <p class="text-[11px] sm:text-xs text-slate-600 mt-0.5">+62 895-1255-9848 (Admin)</p>
-            <p class="text-[11px] sm:text-xs text-slate-600">+62 895-1255-9848 (Reservasi)</p>
+            <p class="text-[11px] sm:text-xs text-slate-600">+62 895-0116-8348 (reservasi)</p>
           </div>
         </div>
 
@@ -441,7 +438,7 @@
           </div>
           <div class="min-w-0">
             <h4 class="font-bold text-[#0E5C68] text-xs sm:text-sm">Jam Operasional</h4>
-            <p class="text-[11px] sm:text-xs text-slate-600 mt-0.5">Senin - Minggu : 07:00 - 18:00 WIB</p>
+            <p class="text-[11px] sm:text-xs text-slate-600 mt-0.5">Senin - Minggu : 07:00 - 17.00 WIB</p>
           </div>
         </div>
 
@@ -484,7 +481,7 @@
       <div class="space-y-5">
 
         <a href="#home" class="flex items-center gap-3 text-white">
-<img src="images/logo.png" alt="Logo Jelajah Rafting" class="w-10 h-10 object-contain" onerror="this.src='images/placeholder.jpg'" />
+          <img src="images/logo.png" alt="Logo Jelajah Rafting" class="w-10 h-10 object-contain" onerror="this.src='images/placeholder.jpg'" />
           <div class="flex flex-col">
             <span class="text-base font-black tracking-wider uppercase leading-none">
               Jelajah Rafting
@@ -503,16 +500,16 @@
         </p>
 
         <div class="flex gap-3 pt-2">
-          <a href="https://instagram.com/NAMA_INSTAGRAM_KAMU" target="_blank" class="w-10 h-10 rounded-lg bg-white/5 hover:bg-red-500 hover:text-white flex items-center justify-center transition duration-300">
+          <a href="https://instagram.com/raftingbogor_syifaadventureU" target="_blank" class="w-10 h-10 rounded-lg bg-white/5 hover:bg-red-500 hover:text-white flex items-center justify-center transition duration-300">
             <i class="fab fa-instagram"></i>
           </a>
           <a href="https://facebook.com/NAMA_FACEBOOK_KAMU" target="_blank" class="w-10 h-10 rounded-lg bg-white/5 hover:bg-blue-600 hover:text-white flex items-center justify-center transition duration-300">
             <i class="fab fa-facebook-f"></i>
           </a>
-          <a href="https://tiktok.com/@NAMA_TIKTOK_KAMU" target="_blank" class="w-10 h-10 rounded-lg bg-white/5 hover:bg-black hover:text-white flex items-center justify-center transition duration-300">
+          <a href="https://tiktok.com/@iraboyenk" target="_blank" class="w-10 h-10 rounded-lg bg-white/5 hover:bg-black hover:text-white flex items-center justify-center transition duration-300">
             <i class="fab fa-tiktok"></i>
           </a>
-          <a href="https://youtube.com/@NAMA_YOUTUBE_KAMU" target="_blank" class="w-10 h-10 rounded-lg bg-white/5 hover:bg-red-600 hover:text-white flex items-center justify-center transition duration-300">
+          <a href="https://youtube.com/@raftingbogorsyifaadventure" target="_blank" class="w-10 h-10 rounded-lg bg-white/5 hover:bg-red-600 hover:text-white flex items-center justify-center transition duration-300">
             <i class="fab fa-youtube"></i>
           </a>
         </div>
@@ -575,15 +572,16 @@
           </li>
           <li class="flex items-center gap-3">
             <i class="fas fa-phone-alt text-[#FF6A3D]"></i>
-            <a href="https://wa.me/6281234567890"
+            <a href="https://wa.me/089512559848"
                target="_blank"
                class="hover:text-white transition">
-              +62 812-3456-7890
+              +62 895-1255-9849 (admin)
+              +62 895-0116-8348 (reservasi)
             </a>
           </li>
           <li class="flex items-center gap-3">
             <i class="fas fa-envelope text-[#FF6A3D]"></i>
-            <a href="mailto:@raftingsyifaadventure.com" class="hover:text-white transition">info@raftingsyifaadventure.com</a>
+            <a href="mailto:@Jelajahrafting.com" class="hover:text-white transition">@Jelajahrafting.com</a>
           </li>
         </ul>
       </div>
